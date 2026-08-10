@@ -1,0 +1,41 @@
+# Inverting Amplifier (Digital Inverter) Using Verilog
+
+## Objective
+To implement a digital inverter (NOT gate) in Verilog HDL and verify its operation using simulation.
+
+## Files
+- inverter.v         : Verilog design
+- inverter_tb.v      : Testbench
+- README.md          : Project documentation
+
+## Truth Table
+
+| A | Y |
+|---|---|
+| 0 | 1 |
+| 1 | 0 |
+
+## Simulation Steps
+
+### Using ModelSim
+
+vlib work
+vlog inverter.v
+vlog inverter_tb.v
+vsim inverter_tb
+run -all
+
+### Using Vivado
+
+1. Create a new RTL project.
+2. Add inverter.v.
+3. Add inverter_tb.v as the simulation source.
+4. Run Behavioral Simulation.
+
+## Expected Result
+
+The output is always the complement of the input.
+
+A = 0 → Y = 1
+
+A = 1 → Y = 0
